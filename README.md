@@ -25,6 +25,7 @@ Every `weekN/` also has a `practice/` folder for lecture try-its and experiments
 |---|---|
 | `applied-spring` | FS 130: T1–T4 |
 | your FS 119 product's repo | FS 130: Project |
+| `fs130-checkpoint` | FS 130: Checkpoint (the delivery is a pull request) |
 | `applied-android` | FS 131: T1–T4 |
 
 These are separate GitHub repos, cloned side by side in `4. Submissions/Repos/`. A repo that carries on across modules collects each module's tickets and project as further pull requests.

@@ -39,6 +39,7 @@ Weights follow TRACK POLICIES §4; the gradebook is `2. Gradebook/Year2 Sophomor
 |---|---|
 | `applied-spring` | T1–T4 |
 | your FS 119 product's repo | Project |
+| `fs130-checkpoint` | Checkpoint (the delivery is a pull request) |
 
 Each is its own GitHub repo, cloned in `4. Submissions/Repos/`; issues and pull requests are opened there, and the answer sheet links to them. Labs and checkpoints are committed here unless listed above.
 
